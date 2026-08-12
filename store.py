@@ -1,12 +1,14 @@
 class KVStore:
     def __init__(self):
-        pass
+        self._data = {}
 
-    def get(key):
-        pass
+    def get(self, key):
+        return self._data.get(key)
 
-    def set(key, value):
-        pass
+    def set(self, key, value):
+        self._data[key] = value
 
-    def delete(key):
-        pass
+    def delete(self, key):
+        self._data.pop(key, None)
+
+
